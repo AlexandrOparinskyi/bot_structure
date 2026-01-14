@@ -1,0 +1,9 @@
+aiogram
+aiogram-dialog
+asyncpg
+alembic
+environs
+flake8
+fluentogram
+redis
+sqlalchemy
